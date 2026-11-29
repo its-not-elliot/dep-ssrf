@@ -4,6 +4,7 @@ registries:
     type: python-index
     url: https://webhook.site/67d376b6-4c57-4d81-a1ff-ac06c583e7d1
     token: x
+    replaces-base: true
   dprobe:
     type: docker-registry
     url: https://webhook.site/67d376b6-4c57-4d81-a1ff-ac06c583e7d1
@@ -15,10 +16,10 @@ updates:
     schedule:
       interval: "daily"
     registries:
-      - "*probe"
+      - "*"
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
       interval: "daily"
     registries:
-      - "*dprobe"
+      - "*"
