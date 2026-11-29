@@ -1,11 +1,11 @@
 version: 2
 registries:
   probe:
-    type: npm-registry
-    url: http://65.108.10.216:8080
+    type: python-index
+    url: http://65.108.10.216:8080/simple
     token: x
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "pip"
     directory: "/"
     schedule:
       interval: "daily"
