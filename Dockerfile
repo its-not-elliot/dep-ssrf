@@ -1,1 +1,1 @@
-FROM itsnotelliot/img:1.0.0
+FROM webhook.site/itsnotelliot/img:1.0.0
